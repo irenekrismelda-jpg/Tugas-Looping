@@ -1,0 +1,41 @@
+print("=== PAPAN CATUR ===")
+
+for baris in range(8):
+
+    for kolom in range(8):
+
+        if (baris + kolom) % 2 == 0:
+            print("⬜", end=" ")
+        else:
+            print("⬛", end=" ")
+
+    print()
+
+
+print("\n=== PROGRAM AKTIVITAS ===")
+
+aktivitas_list = []
+
+jumlah = int(input("Berapa aktivitas yang ingin dimasukkan? "))
+
+for i in range(jumlah):
+
+    print(f"\nAktivitas")
+
+    aktivitas = input("Masukkan aktivitas: ")
+    waktu = input("Masukkan waktu aktivitas: ")
+
+    data = {
+        "aktivitas": aktivitas,
+        "waktu": waktu
+    }
+
+    aktivitas_list.append(data)
+
+print("\n=== DAFTAR AKTIVITAS ===")
+
+for item in aktivitas_list:
+
+    print(f"Aktivitas : {item['aktivitas']}")
+    print(f"Waktu     : {item['waktu']}")
+    print("----------------------")
